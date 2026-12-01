@@ -1,0 +1,20 @@
+My Personal Information
+Name
+Your Name
+
+Age
+20
+
+Email
+youremail@example.com
+
+Education
+Your College Name
+
+Skills
+HTML
+CSS
+JavaScript
+Hobbies
+Reading
+Gaming
